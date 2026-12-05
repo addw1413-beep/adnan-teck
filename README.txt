@@ -1,0 +1,1 @@
+عدنان تيك | Adnan Tech\n\nافتح index.html في المتصفح أو باستخدام Live Server في VS Code.\nالملفات: index.html للمحتوى، style.css للتصميم، script.js للتفاعلات.\nرقم واتساب موجود في script.js داخل WHATSAPP_NUMBER بصيغة دولية دون +.\nبطاقات الأعمال أمثلة تجريبية. نموذج التواصل يفتح واتساب ولا يخزن البيانات على خادم.\n
